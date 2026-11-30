@@ -10,3 +10,8 @@ sv:
       enable_signatures: "Aktivera signaturer"
       show_signatures: "Se användarsignaturer under inlägg"
       my_signature: "Min signatur"
+      signature_placeholder: "Giltig webbadress till en bild"
+      not_allowed: "Ditt konto tillhör ingen grupp som får använda signaturer."
+      characters_remaining:
+        one: "%{count} tecken kvar"
+        other: "%{count} tecken kvar"
