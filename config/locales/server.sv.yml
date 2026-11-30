@@ -7,4 +7,10 @@
 sv:
   site_settings:
     signatures_enabled: "Aktivera användarskapade signaturer under inlägg?"
+    signatures_advanced_mode: "Låt användare skapa signaturer med den vanliga inläggsredigeraren. ÅTERSTÄLLER alla befintliga signaturer."
     signatures_visible_by_default: "Gör signaturer synliga som standard. Detta gör signaturer synliga även för anonyma besökare."
+    signatures_allowed_groups: "Tillåt bara användare i dessa grupper att ha signaturer. Lämna tomt för att tillåta alla användare."
+    signatures_show_in_categories: "Visa bara signaturer i dessa kategorier. Lämna tomt för att visa i alla kategorier."
+    signatures_first_post_only: "Visa bara signaturer under det första inlägget i ett ämne."
+    signatures_max_length: "Högsta tillåtna antal tecken i signaturer i avancerat läge."
+    signatures_max_image_height: "Maxhöjd i pixlar för signaturbilder."
