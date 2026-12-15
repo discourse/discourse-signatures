@@ -11,3 +11,7 @@ pt_BR:
       show_signatures: "Exibir assinaturas de usuário(a) abaixo das postagens"
       my_signature: "Minha assinatura"
       signature_placeholder: "URL válida para uma imagem"
+      not_allowed: "Sua conta não está em um grupo que tem permissão para usar assinaturas."
+      characters_remaining:
+        one: "%{count} caractere restante"
+        other: "%{count} caractere(s) restante(s)"
